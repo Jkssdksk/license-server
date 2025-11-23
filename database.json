@@ -1,0 +1,41 @@
+{
+  "config": {
+    "panelImage": null,
+    "authChannel": "1442170183639896236",
+    "breakChannel": null,
+    "passwordConfigured": {
+      "1442151217236152475": true
+    }
+  },
+  "licenses": {
+    "86BF5227DEA3B4A0EC24D5F088FBE6EA": {
+      "fileName": "teste-1.lua",
+      "userId": "1304898590455631924",
+      "userName": "dev.maxwesley",
+      "authorized": false,
+      "createdAt": "2025-11-23T15:08:43.821Z"
+    },
+    "9D50B39853686240B4CB1D814B4E50CB": {
+      "fileName": "teste.lua",
+      "userId": "1304898590455631924",
+      "userName": "dev.maxwesley",
+      "authorized": false,
+      "createdAt": "2025-11-23T15:19:04.944Z"
+    },
+    "7CB53A20A3FB7F85C95659569F8F0E20": {
+      "fileName": "teste.lua",
+      "userId": "1304898590455631924",
+      "userName": "dev.maxwesley",
+      "authorized": false,
+      "createdAt": "2025-11-23T17:33:27.176Z"
+    },
+    "D6F1BF975D57AC7065B29E478412E68A": {
+      "fileName": "teste.lua",
+      "userId": "1304898590455631924",
+      "userName": "dev.maxwesley",
+      "authorized": false,
+      "createdAt": "2025-11-23T17:43:47.766Z"
+    }
+  },
+  "burnedLicenses": []
+}

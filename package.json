@@ -1,0 +1,17 @@
+{
+  "name": "perseus-license-server",
+  "version": "1.0.0",
+  "description": "Servidor HTTP para verificação de licenças do Perseus Bot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["license", "server", "perseus"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7"
+  }
+}
